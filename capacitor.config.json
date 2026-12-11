@@ -1,0 +1,10 @@
+{
+  "appId": "com.mawrid.trade",
+  "appName": "MAWRID",
+  "webDir": "www",
+  "plugins": {
+    "PushNotifications": {
+      "presentationOptions": ["alert", "sound"]
+    }
+  }
+}
